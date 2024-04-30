@@ -12,3 +12,22 @@ docker login
 
 ![image](https://github.com/ReinerLau/imrobot-monitor/assets/103234074/e5b8a018-2243-42fd-821a-0b66b161b42c)
 
+# 打标签
+
+```shell
+docker tag <已存在的镜像名> <用户名>/<仓库名>
+```
+
+# 推送
+
+```shell
+docker push <用户名>/<仓库名>
+```
+
+# 校验镜像是否上传成功
+
+```shell
+docker inspect <用户名>/<仓库名>
+```
+
+
