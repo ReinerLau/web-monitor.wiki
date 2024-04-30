@@ -43,11 +43,3 @@ docker save -o <保存路径/文件名.tar> <镜像名称>
 ```shell
 docker load -i <镜像文件路径/文件名.tar>
 ```
-
-# docker compose
-
-## 运行
-
-```shell
-docker-compose up -d
-```
