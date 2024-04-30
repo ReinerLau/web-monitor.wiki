@@ -20,6 +20,12 @@ docker run -p 3000:3000 <镜像名称>
 docker pull <镜像名称>
 ```
 
+## 查看镜像
+
+```shell
+docker image ls
+```
+
 ## 创建镜像
 
 ```shell
