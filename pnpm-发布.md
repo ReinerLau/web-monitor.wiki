@@ -1,3 +1,13 @@
+# 准备工作
+
+```shell
+npm config set registry https://registry.npmjs.org/
+```
+
+```shell
+npm login
+```
+
 # 区分开发环境与生产环境的入口
 
 ```json
@@ -23,3 +33,9 @@ pnpm --filter '@imrobot/*' publish --access public
 
 - access: 没有交钱的话只能发布为 public 包
 - filter: 指定要发布的包
+
+# 删除包或版本
+
+```shell
+npm unpublish
+```
