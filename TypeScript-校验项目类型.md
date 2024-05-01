@@ -7,8 +7,10 @@ pnpm add -D typescript
 # 命令
 
 ```shell
-tsc
+tsc --watch
 ```
+
+- --watch: 监听模式
 
 # 配置
 
