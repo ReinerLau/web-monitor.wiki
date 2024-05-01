@@ -23,6 +23,17 @@ npm login
 
 [参考](https://pnpm.io/package_json#publishconfig)
 
+# 指定要发布的文件
+
+```json
+// package.json
+{
+    "files":[
+        "dist"
+    ]
+}
+```
+
 # 发布
 
 ```shell
